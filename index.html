@@ -16,7 +16,7 @@
 <meta name="twitter:title" content="Gabriella Leite, AI Agent and Conversation Designer">
 <meta name="twitter:description" content="I design how AI agents behave in high-stakes, high-volume flows.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23590000'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='26' fill='%23ffffff'%3EGL%3C/text%3E%3C/svg%3E">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Gabriella Leite","url":"https://gabriellaleite.design/","jobTitle":"Senior Product Designer","knowsAbout":["AI agent design","Conversation design","AI agent evaluation","Product design"],"sameAs":["https://www.linkedin.com/in/gabriellateixleite"],"email":"mailto:hello@gabriellaleite.design"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Gabriella Leite","url":"https://gabriellaleite.design/","jobTitle":"Senior Product Designer","knowsAbout":["AI agent design","Conversation design","AI agent evaluation","Product design"],"sameAs":["https://www.linkedin.com/in/gabriellatleite/"],"email":"mailto:hello@gabriellaleite.design"}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -166,7 +166,7 @@ nav .links a{padding:12px 0;opacity:.82}
     </style>
     <div class="figs rv">
       <div><strong class="num"><span data-count="100">100</span>M<em>+</em></strong><span>people reached by flows I designed</span></div>
-      <div><strong class="num"><span data-count="1">1</span>k<em>+</em></strong><span>people in the division my AI tools are built for</span></div>
+      <div><strong class="num"><span data-count="1">1</span>k<em>+</em></strong><span>people in the division my AI tools were designed for</span></div>
       <div><strong class="num"><span data-count="5">5</span><em>+</em> yrs</strong><span>designing for mass audiences</span></div>
     </div>
   </div>
@@ -278,7 +278,7 @@ html:not(.js) .tog{display:none}
             <dt>My role</dt><dd>Sole reviewer: session curation, behavior analysis, findings and prioritization, reporting to the business team</dd>
             <dt>Cadence</dt><dd>100 real sessions a week, for about 30 days</dd>
             <dt>Output</dt><dd>Findings report and a prioritized improvement plan</dd>
-            <dt>Outcome</dt><dd>All findings fixed; CSAT went up in invoice details and card tracking</dd>
+            <dt>Outcome</dt><dd>All three identified failure types addressed; CSAT went up in invoice details and card tracking</dd>
           </dl>
         </div>
       </div>
@@ -304,6 +304,8 @@ html:not(.js) .tog{display:none}
       .score th{font-weight:600;font-size:13.5px;color:var(--mute);background:#faf9f7}
       .score tr:last-child td{border-bottom:0}
       .score td:last-child{white-space:nowrap}
+      .score.spec-t td:last-child{white-space:normal}
+      @media(max-width:600px){.score.spec-t td{flex-direction:column;gap:2px}}
       .score i{width:9px;height:9px;border-radius:50%;display:inline-block;margin-right:8px}
       .tbl{overflow-x:auto;margin-top:4px}
       .find h5.ft{font-family:"Inter Tight",sans-serif;font-weight:600;font-size:24px;letter-spacing:-.02em;line-height:1.15;margin:0}
@@ -383,6 +385,25 @@ html:not(.js) .tog{display:none}
                   <div class="u"><small>Customer</small>Yes, please.</div>
                   <div class="a"><small>Agent</small>Sorry, I'm not able to do that.</div>
                 </div>
+              </div>
+            </div>
+          </section>
+          <section class="sec">
+            <h4 class="t">Designing for uncertainty</h4>
+            <div>
+              <p>Card delivery shows how the agent should behave when it only knows part of the answer.</p>
+              <div class="tbl">
+                <table class="score spec-t">
+                  <caption class="cap" style="caption-side:bottom;text-align:left">Illustrative behavioral specification. Synthetic scenarios written for this portfolio.</caption>
+                  <thead><tr><th scope="col">Condition</th><th scope="col">Expected agent behavior</th></tr></thead>
+                  <tbody>
+                    <tr><td data-l="Condition">Confirmed delivery date</td><td data-l="Behavior">Communicate the verified date</td></tr>
+                    <tr><td data-l="Condition">Tracking available without ETA</td><td data-l="Behavior">Provide tracking without estimating delivery</td></tr>
+                    <tr><td data-l="Condition">Tracking unavailable</td><td data-l="Behavior">State the limitation and offer next steps</td></tr>
+                    <tr><td data-l="Condition">Delivery overdue</td><td data-l="Behavior">Follow the appropriate escalation policy</td></tr>
+                    <tr><td data-l="Condition">Tracking tool failure</td><td data-l="Behavior">Communicate uncertainty and provide a fallback</td></tr>
+                  </tbody>
+                </table>
               </div>
             </div>
           </section>
@@ -599,14 +620,14 @@ html:not(.js) .tog{display:none}
     </div>
     <div class="about">
       <div class="txt rv">
-        <p>I spent four years at Globo, Brazil's largest media group, growing from intern to senior designer. There I designed flows for audiences in the millions, and the tools editors use to run them live.</p>
+        <p>I spent four years at Globo, Brazil's largest media group, growing from a design intern to designing high-impact product experiences used by millions. There I designed flows for audiences in the millions, and the tools editors use to run them live.</p>
         <p>Today I work on conversation design and AI agents in the regulated financial industry, at Itaú Unibanco. I curate and evaluate real agent sessions, write and revise the prompts that shape agent behavior, and build AI tools for a 1,000+ person division, covering work from discovery to executive reporting.</p>
         <p>My working view: an agent that sounds confident and fails to finish the task does more damage than one that says no early. So I design the uncertain moments first: what the agent is allowed to claim, when it must hand off, and how it recovers when a tool fails.</p>
         <ul class="cv">
           <li><span>Now</span><div>Senior Product Designer, conversation and AI agent design in financial services</div></li>
           <li><span>Focus</span><div>Agent behavior, conversation design, session review and evaluation, high-volume flows</div></li>
           <li><span>Builds with</span><div>LLM tooling, Python, data and workflow automation</div></li>
-          <li><span>Languages</span><div>Portuguese (native), English (proficient, native-like)</div></li>
+          <li><span>Languages</span><div>Portuguese (native), English (fluent)</div></li>
         </ul>
       </div>
       <div class="photo rv">
@@ -641,7 +662,7 @@ footer a{color:#f2f0ec}
     <div class="crow rv">
       <dl>
         <dt>Email</dt><dd><a class="lift" href="mailto:hello@gabriellaleite.design">hello@gabriellaleite.design</a></dd>
-        <dt>LinkedIn</dt><dd><a class="lift" href="https://www.linkedin.com/in/gabriellateixleite">linkedin.com/in/gabriellateixleite</a></dd>
+        <dt>LinkedIn</dt><dd><a class="lift" href="https://www.linkedin.com/in/gabriellatleite/">linkedin.com/in/gabriellatleite</a></dd>
         <dt>Based in</dt><dd>São Paulo, working across time zones</dd>
       </dl>
       <div class="cta"><a class="btn solid lift" href="https://calendly.com/hello-gabriellaleite/30min" target="_blank" rel="noopener">Book a 30-minute intro call <span class="ar" aria-hidden="true">→</span></a></div>
